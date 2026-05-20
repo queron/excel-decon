@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# Conversion scratch artifacts kept out of source control.
+outputs/dummy_formulas.jsonl
+outputs/formula_probe*.xlsx
+outputs/roundtrip_et.xlsx
